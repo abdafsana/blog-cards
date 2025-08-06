@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog Cards</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <h1>İş Elanları Saytı</h1>
+    </header>
+
+    <div class="container">
+        <div class="blog-card">
+            <img src="https://media.istockphoto.com/id/2196870531/photo/making-decision-on-the-move.jpg?s=612x612&w=0&k=20&c=l9LHXSh1d2NBSldDxSDRsLRDJwmm7mMuMsOTlQFcNW0=" alt="Blog 1 Önizləmə">
+            <div class="blog-content">
+                <h2 class="blog-title">2025-ci ildə xəyalınızdakı işi necə əldə etmək olar</h2>
+                <p class="blog-summary">İş bazarında fərqlənmək və ideal rolunuzu əldə etmək üçün ən son strategiyaları kəşf edin.</p>
+                <p class="blog-meta">Müəllif: John Doe | 1 Avqust 2025</p>
+                <button class="read-more" data-blog-id="1">Daha çox oxu</button>
+            </div>
+        </div>
+        <div class="blog-card">
+            <img src="https://media.istockphoto.com/id/2173915109/photo/skill-competency-development-concept-up-new-ability-skill-training-for-technology-evolution.jpg?s=612x612&w=0&k=20&c=xjzDpZbVEdCXCOUqM6JzqVf8XmkK46vu05JwTc3QU8U=" alt="Blog 2 Önizləmə">
+            <div class="blog-content">
+                <h2 class="blog-title">İşəgötürənlərin axtardığı ən yaxşı 10 bacarıq</h2>
+                <p class="blog-summary">Karyeranızı gücləndirəcək və sizi ən yaxşı namizəd edəcək əsas bacarıqları öyrənin.</p>
+                <p class="blog-meta">Müəllif: Jane Smith | 28 İyul 2025</p>
+                <button class="read-more" data-blog-id="2">Daha çox oxu</button>
+            </div>
+        </div>
+        <div class="blog-card">
+            <img src="https://media.istockphoto.com/id/2187465701/photo/a-successful-businesswoman-is-using-a-laptop-and-working-in-the-office.jpg?s=612x612&w=0&k=20&c=qWWdbFydb4gUN4FUHDynPHiXfKXMy08MDqHf5m20gr0=" alt="Blog 3 Önizləmə">
+            <div class="blog-content">
+                <h2 class="blog-title">Uzaqdan işin gələcəyi</h2>
+                <p class="blog-summary">Uzaqdan işin məşğulluğun gələcəyini necə formalaşdırdığını və bunun sizin üçün nə demək olduğunu araşdırın.</p>
+                <p class="blog-meta">Müəllif: Alice Johnson | 25 İyul 2025</p>
+                <button class="read-more" data-blog-id="3">Daha çox oxu</button>
+            </div>
+        </div>
+        <div class="blog-card">
+            <img src="https://media.istockphoto.com/id/2161111602/photo/happy-multiracial-business-team-talking-on-a-meeting-in-the-office.jpg?s=612x612&w=0&k=20&c=UVzKdUInmPiMU4RVMq9Ws_ouXevRLX56nuq_AmVMT-U=" alt="Blog 4 Önizləmə">
+            <div class="blog-content">
+                <h2 class="blog-title">Karyera uğuru üçün şəbəkə qurma məsləhətləri</h2>
+                <p class="blog-summary">Şəbəkə qurma sənətini mənimsəyin ki, yeni imkanlar açın və peşəkar inkişaf edin.</p>
+                <p class="blog-meta">Müəllif: Bob Wilson | 20 İyul 2025</p>
+                <button class="read-more" data-blog-id="4">Daha çox oxu</button>
+            </div>
+        </div>
+        <div class="blog-card">
+            <img src="https://media.istockphoto.com/id/1303506802/photo/businessman-reading-a-resume-on-digital-tablet-to-hire-correct-personnel.jpg?s=612x612&w=0&k=20&c=kiyMjTPyJY34QH_o_y2NKv37FIXRmstHPGW4196loqg=" alt="Blog 5 Önizləmə">
+            <div class="blog-content">
+                <h2 class="blog-title">Qalib CV necə yazılır</h2>
+                <p class="blog-summary">Diqqəti cəlb edən və müsahibələrə dəvət alan CV-ni bu ekspert məsləhətləri ilə hazırlayın.</p>
+                <p class="blog-meta">Müəllif: Emma Davis | 15 İyul 2025</p>
+                <button class="read-more" data-blog-id="5">Daha çox oxu</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Blog detalları üçün modal -->
+    <div id="blog-modal" class="modal">
+        <div class="modal-content">
+            <span class="cancel">&times;</span>
+            <div id="modal-body"></div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 İş Elanları Saytı. Bütün hüquqlar qorunur.</p>
+        <div>
+            <a href="#">Facebook</a>
+            <a href="#">X</a>
+            <a href="#">LinkedIn</a>
+        </div>
+    </footer>
+
+    <script src="/sript.js"></script>
+</body>
+</html>
